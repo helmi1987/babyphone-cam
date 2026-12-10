@@ -14,7 +14,7 @@
     "start": "node server/index.js"
   },
   "dependencies": {
-    "mediasoup": "^3.32.2",
+    "mediasoup": "^3.34.0",
     "selfsigned": "^5.5.0",
     "ws": "^8.23.1"
   },
